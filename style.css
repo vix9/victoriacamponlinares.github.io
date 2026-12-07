@@ -1,4 +1,6 @@
 
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
 * {
     box-sizing: border-box;
 }
@@ -7,7 +9,7 @@ body {
     margin: 0;
     color: #252525;
     background: #fff;
-    font: 16px/1.7 Georgia, "Times New Roman", serif;
+    font: 16px/1.7 Inter, Arial, sans-serif;
 }
 
 .site {
@@ -33,10 +35,11 @@ a:hover {
 }
 
 .name {
-    font-size: 29px;
+    font-size: 40px;
     line-height: 1.2;
     margin: 0;
     font-weight: normal;
+    font-family: "Instrument Serif", serif;
 }
 
 .languages,
